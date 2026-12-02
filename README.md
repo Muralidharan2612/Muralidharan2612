@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🌱 I’m currently learning React Native, Svelet... and so on
+- 🌱 I’m currently learning Go lang and backend technologies
 - 😄 Pronouns: He / Him
 - ⚡ Fun fact: Only language i know javascript and little bit typescript
 
